@@ -12,8 +12,8 @@ Built a Windows Server 2022 Active Directory environment to practice common help
 
 [**Full PDF Documentation w/ images**](./pdfs/adlab.pdf)
 
-### Ticketing System Workflow & Documentation Lab
-Simulated help desk ticketing workflow using Spiceworks, including end-user ticket submission, end-user communication, issue documentation, closing notes and created a tutorial-style knowledge base article to reflect real-world support processes.
+### ServiceNow Workflow & Documentation Lab
+Simulated help desk ticketing workflow using ServiceNow, including end-user ticket submission, end-user communication, issue documentation, closing notes and created a tutorial-style knowledge base article to reflect real-world support processes.
 
 [**Full PDF Documentation w/ images**](./pdfs/ticketlab.pdf)
 
